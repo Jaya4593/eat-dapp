@@ -1,0 +1,12 @@
+[package]
+name = "marketplace"
+version = "1.0.0"
+authors = []
+
+[addresses]
+marketplace_addr = "0x972bfdeb98b631614f5577b739e247d046a515c9cc77eecdeb02fca14e36ee8a"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-framework.git", rev = "mainnet", subdir = "aptos-framework" }
+
+[dev-dependencies]
